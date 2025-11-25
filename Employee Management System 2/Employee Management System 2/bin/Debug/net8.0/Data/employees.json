@@ -1,0 +1,14 @@
+[
+  {
+    "Position": 0,
+    "Salary": 700.0,
+    "Department": "office",
+    "HireDate": "2025-11-25T10:48:44.2695727+04:00",
+    "WorkInfo": {
+      "OfficeNumber": "200",
+      "Floor": 24
+    },
+    "Id": 2006,
+    "Name": "Ibrahim"
+  }
+]

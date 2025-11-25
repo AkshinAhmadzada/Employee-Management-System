@@ -1,0 +1,280 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\data\\employees.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\data\\employees.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\exceptions\\fileloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\exceptions\\fileloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\exceptions\\invalidworkinfoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\exceptions\\invalidworkinfoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\models\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\models\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\exceptions\\employeenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\exceptions\\employeenotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\exceptions\\\u0130nvalidsalaryexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\exceptions\\\u0130nvalidsalaryexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\exceptions\\namelengthexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\exceptions\\namelengthexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\exceptions\\nameemptyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\exceptions\\nameemptyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\exceptions\\duplicateemployeeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\exceptions\\duplicateemployeeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|c:\\users\\akshin\\desktop\\main task\\employee management system 2\\employee management system 2\\employee management system 2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D0666167-D139-48D3-9AFD-D90FAE519299}|Employee Management System 2\\Employee Management System 2.csproj|solutionrelative:employee management system 2\\employee management system 2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\IPrintable.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Models\\IPrintable.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\IPrintable.cs",
+              "RelativeToolTip": "Employee Management System 2\\Models\\IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:11:46.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "employees.json",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Data\\employees.json",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Data\\employees.json",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Data\\employees.json",
+              "RelativeToolTip": "Employee Management System 2\\Data\\employees.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T05:42:32.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileLoadException.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\FileLoadException.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Exceptions\\FileLoadException.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\FileLoadException.cs",
+              "RelativeToolTip": "Employee Management System 2\\Exceptions\\FileLoadException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:51:44.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InvalidWorkInfoException.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\InvalidWorkInfoException.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Exceptions\\InvalidWorkInfoException.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\InvalidWorkInfoException.cs",
+              "RelativeToolTip": "Employee Management System 2\\Exceptions\\InvalidWorkInfoException.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:51:28.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "\u0130nvalidSalaryException.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\\u0130nvalidSalaryException.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Exceptions\\\u0130nvalidSalaryException.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\\u0130nvalidSalaryException.cs",
+              "RelativeToolTip": "Employee Management System 2\\Exceptions\\\u0130nvalidSalaryException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:50:56.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NameLengthException.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\NameLengthException.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Exceptions\\NameLengthException.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\NameLengthException.cs",
+              "RelativeToolTip": "Employee Management System 2\\Exceptions\\NameLengthException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:50:39.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NameEmptyException.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\NameEmptyException.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Exceptions\\NameEmptyException.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\NameEmptyException.cs",
+              "RelativeToolTip": "Employee Management System 2\\Exceptions\\NameEmptyException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:50:08.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\EmployeeNotFoundException.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Exceptions\\EmployeeNotFoundException.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\EmployeeNotFoundException.cs",
+              "RelativeToolTip": "Employee Management System 2\\Exceptions\\EmployeeNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:49:44.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DuplicateEmployeeException.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\DuplicateEmployeeException.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Exceptions\\DuplicateEmployeeException.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Exceptions\\DuplicateEmployeeException.cs",
+              "RelativeToolTip": "Employee Management System 2\\Exceptions\\DuplicateEmployeeException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:49:24.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "Employee Management System 2\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwGkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:48:50.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\Position.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Models\\Position.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\Position.cs",
+              "RelativeToolTip": "Employee Management System 2\\Models\\Position.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:48:35.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\Contact.cs",
+              "RelativeToolTip": "Employee Management System 2\\Models\\Contact.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAApwBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:48:27.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\Employee.cs",
+              "RelativeToolTip": "Employee Management System 2\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:48:17.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Models\\Person.cs",
+              "RelativeToolTip": "Employee Management System 2\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:48:07.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee Management System 2.csproj",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Employee Management System 2.csproj",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Employee Management System 2.csproj",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Employee Management System 2.csproj",
+              "RelativeToolTip": "Employee Management System 2\\Employee Management System 2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-20T11:44:15.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Program.cs",
+              "RelativeDocumentMoniker": "Employee Management System 2\\Program.cs",
+              "ToolTip": "C:\\Users\\Akshin\\Desktop\\Main Task\\Employee Management System 2\\Employee Management System 2\\Program.cs",
+              "RelativeToolTip": "Employee Management System 2\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwB8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:43:56.139Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

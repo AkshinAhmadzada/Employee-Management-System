@@ -1,0 +1,18 @@
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\bin\Debug\net8.0\Employee Management System 2.exe
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\bin\Debug\net8.0\Employee Management System 2.deps.json
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\bin\Debug\net8.0\Employee Management System 2.runtimeconfig.json
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\bin\Debug\net8.0\Employee Management System 2.dll
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\bin\Debug\net8.0\Employee Management System 2.pdb
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\Employee Management System 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\Employee Management System 2.AssemblyInfoInputs.cache
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\Employee Management System 2.AssemblyInfo.cs
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\Employee Management System 2.csproj.CoreCompileInputs.cache
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\Employee Management System 2.dll
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\refint\Employee Management System 2.dll
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\Employee Management System 2.pdb
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\Employee Management System 2.genruntimeconfig.cache
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\ref\Employee Management System 2.dll
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\Employee Management System 2.csproj.AssemblyReference.cache
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\obj\Debug\net8.0\Employee.A76B68E1.Up2Date
+C:\Users\Akshin\Desktop\Main Task\Employee Management System 2\Employee Management System 2\bin\Debug\net8.0\Data\employees.json
